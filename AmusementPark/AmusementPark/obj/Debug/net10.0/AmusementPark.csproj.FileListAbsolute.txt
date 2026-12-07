@@ -1,0 +1,14 @@
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/obj/Debug/net10.0/AmusementPark.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/obj/Debug/net10.0/AmusementPark.AssemblyInfoInputs.cache
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/obj/Debug/net10.0/AmusementPark.AssemblyInfo.cs
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/obj/Debug/net10.0/AmusementPark.csproj.CoreCompileInputs.cache
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/bin/Debug/net10.0/AmusementPark
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/bin/Debug/net10.0/AmusementPark.deps.json
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/bin/Debug/net10.0/AmusementPark.runtimeconfig.json
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/bin/Debug/net10.0/AmusementPark.dll
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/bin/Debug/net10.0/AmusementPark.pdb
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/obj/Debug/net10.0/AmusementPark.dll
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/obj/Debug/net10.0/refint/AmusementPark.dll
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/obj/Debug/net10.0/AmusementPark.pdb
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/obj/Debug/net10.0/AmusementPark.genruntimeconfig.cache
+/Users/hashem/RiderProjects/AmusementPark/AmusementPark/obj/Debug/net10.0/ref/AmusementPark.dll
